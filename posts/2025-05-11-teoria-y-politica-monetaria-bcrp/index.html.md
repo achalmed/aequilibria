@@ -50,7 +50,7 @@ Bitcoin, activo altamente especulativo.
 -   Dinámico, Ajuste de acuerdo a las necesidades
 -   Estocástico (aleatorio)
 
-::: {#42ca564d .cell}
+::: {#02e9005b .cell}
 ``` {.python .cell-code}
 import matplotlib.pyplot as plt
 import numpy as np
